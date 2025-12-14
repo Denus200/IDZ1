@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Snake Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Snake Bot</h1>
+            <p class="subtitle">Автономний алгоритм на базі BFS</p>
+        </header>
+
+        <div class="stats-panel">
+            <div class="stat-card">
+                <span class="label">Рахунок</span>
+                <span class="value score" id="score">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">Довжина</span>
+                <span class="value length" id="length">1</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">Рекорд</span>
+                <span class="value record" id="highScore">0</span>
+            </div>
+        </div>
+
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+        </div>
+
+        <div class="controls-area">
+            <div class="speed-control">
+                <div class="speed-header">
+                    <label for="speedSlider">Швидкість симуляції</label>
+                    <span id="speedLabel">Нормально</span>
+                </div>
+                <input type="range" id="speedSlider" min="50" max="200" step="50" value="150">
+                <div class="speed-marks">
+                    <span>Max</span>
+                    <span>Min</span>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button class="btn btn-primary" id="startBtn">▶ Старт</button>
+                <button class="btn btn-warning" id="pauseBtn" style="display: none;">⏸ Пауза</button>
+                <button class="btn btn-stop" id="stopBtn" style="display: none;">⏹ Стоп</button>
+                <button class="btn btn-danger" id="resetBtn">↻ Скинути</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
